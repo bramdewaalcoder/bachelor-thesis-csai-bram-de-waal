@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.pyc
+*.pyo
+
+.ipynb_checkpoints/
+
+.venv/
+venv/
+
+.vscode/
+
+data/raw/
+
+
